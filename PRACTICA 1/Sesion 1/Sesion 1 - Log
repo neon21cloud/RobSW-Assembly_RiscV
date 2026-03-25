@@ -1,0 +1,16 @@
+Sesión 1: SIMULADOR RARS
+
+1 - Simulador RARS
+2 - 
+
+
+addi (suma un registro a un valor)
+b (branch o salto)
+bgt (bucle limitado)
+add (suma de dos registros)
+
+Programas:
+Imprimir texto
+Inicializar
+Contadores de varios tipos
+

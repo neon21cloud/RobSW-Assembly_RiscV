@@ -1,0 +1,31 @@
+#-- Rellenando la memoria con los valores 1,2,3,4,5...
+
+	.data
+	
+inicio:	
+
+
+	.text
+	
+	# Puntero de acceso a memoria
+	la x5, inicio
+	
+	#Registro contador
+	li x6, 0
+	
+bucle:
+	#Aumentamos el contador
+	addi x6, x6, 1
+	
+	#Almacenar el contador en la posición indicada
+	#por el puntero x5
+	sw x6, 0(x5)
+	
+	#Aumentamos el registro donde esta la dirección de memoria
+	#de 4 en 4 porque sabemos que las instrucciones están alineadas
+	addi x5, x5, 4
+	
+	b bucle
+	
+	
+	

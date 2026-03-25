@@ -1,0 +1,30 @@
+Sesión 4: E/S Mapeada
+
+1 - E/S Mapeada en memoria
+2 - Puerto de salida en un sistema real
+3 - Display de 7 segmentos (igual que los leds)
+
+
+Acceder a la zona de mapeo de periférico de la misma manera que accederías a .data
+
+.eqv Constante Numero 
+
+Direccion de LEDs: 0xFFFF0000
+DIreccion de Display de 7 segmentos: 0xFFFF0010
+
+
+
+
+4-------------------------------------
+
+06- 1
+07- 7
+3f- 0
+4f- 3
+5b- 2
+66- 4
+6d- 5
+6f- 9
+7d- 6
+7f- 8
+

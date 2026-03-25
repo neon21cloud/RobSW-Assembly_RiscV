@@ -1,0 +1,17 @@
+	.text
+	
+	# inicializa los valores a los registros
+	addi x5, x0, 5
+	addi x6, x0, 6
+	addi x7, x0, 0
+a:
+	# resta 1 a x5
+	# cuando x5 llegue a 0, para
+	# mientras suma a x7 lo que valga x6
+	beq x5,x0,fin
+	add x7, x7, x6
+	addi x5, x5, -1
+	b a
+fin:
+	li a7, 10
+	ecall

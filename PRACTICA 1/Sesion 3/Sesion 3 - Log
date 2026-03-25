@@ -1,0 +1,133 @@
+Sesion 3: VARIABLES
+
+1 - Pseudo codigo
+2 - El segmento de datos
+3 - Accediendo a una variable: Instrucciones load y store
+4 - Accediendo a varias variables
+
+li - equivalente de addi para definir
+mv - equivalente de add para transferir
+
+la - load address
+lw - load word
+sw - store word 
+
+basic: columna en la que ver las instrucciones reales del risc-v
+
+Las pseudo instrucciones implementan menos instrucciones
+
+Cuantas menos instrucciones, mas pequeño fisicamente el procesador, 
+menor area de silicio requerida
+
+Ademas, esto permite que el nucleo sea modular y ampliable. Hay unas instrucciones por defecto y cada 
+usuario puede implementar sus propias instrucciones mediante software.
+
+
+.data -> Segmento de datos (variables de longitudes distintas: palabra (4bytes))
+.word -> Referencia a la palabra o variable
+
+
+Memory reference Visualizator: ver accesos a memoria
+
+
+
+EJERCICIO 8 -> FIBONACCI
+
+
+
+
+Ejercicios:
+
+1-------------------------------------
+
+00500293
+00600313
+00700393
+00800413
+005007b3
+00600833
+007008b3
+00800933
+00a00893
+
+
+2-------------------------------------
+
+a - 0x10010000
+b - 0x10010000
+c - 0x10010010
+d - 0x10010018
+e - 0x1001001c
+
+
+Dirección	Byte
+0x10010000	01
+0x10010001	00
+0x10010002	00
+0x10010003	00
+0x10010004	02
+0x10010005	00
+0x10010006	00
+0x10010007	00
+---------	-----
+0x10010018	1e
+0x10010019	00
+0x1001001A	00
+0x1001001B	00
+
+
+00000001
+00000002
+00000003
+00000004
+0000000a
+00000014
+0000001e
+00000000
+00000000
+00000000
+00000000
+00000000
+00000000
+....
+00000000
+
+
+
+3-------------------------------------
+
+12345678
+11223344
+cacabaca
+00fabada
+00000000
+00000000
+..
+00000000
+
+¿Qué byte está almacenado en la quinta posición? 44
+¿A qué dirección corresponde? En Binario. 0x10010004
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

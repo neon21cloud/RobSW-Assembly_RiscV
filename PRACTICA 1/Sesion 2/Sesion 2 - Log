@@ -1,0 +1,140 @@
+Sesion 2: ENSAMBLADOR
+
+1 - Funcionamiento de un procesador. Lenguaje ensamblador y Codigo maquina.
+2 - Mapa de memoria. Segmento de codigo
+3 - Etiquetas. Instrucción add
+4 - Expresiones. Istrucción sub
+
+.text Le dice al programa ensamblador que lo siguiente es información y que lo sitúe en el segmento de código
+
+exportar: dump memory to file: visualizar en ghex
+
+etiqueta: dirección de memoria: symbol table
+
+add (suma de registros)
+
+bkpt
+
+
+Programas:
+
+Explican los conceptos nuevos, nada funcional hasta add:
+
+suma de registros
+transferencias
+contadores
+multiplicar por 2
+multiplicar por 4
+suma de todos los enteros
+fibonacci
+
+
+Ejercicios:
+
+1-------------------------------------
+
+Dirección (alineada)	Instrucción en código máq.
+0x0040000	           00000293
+0x0040004	           00000313
+0x0040008                  00128293
+0x004000c                  00530333
+0x0040010                  ff9ff06f
+
+
+Dirección	Byte
+0x0040000	93
+0x0040001	02
+0x0040002	00
+0x0040003	00
+0x0040004	13
+0x0040005	03
+0x0040006	00
+0x0040007	00
+0x0040008	93
+0x0040009	82
+0x004000a	12
+0x004000b	00
+0x004000c	33
+0x004000d	03
+0x004000e	53
+0x004000f	00
+0x0040010	6f
+0x0040011       f0
+0x0040012       9f 
+0x0040013       ff
+
+
+
+2-------------------------------------
+
+Dirección (alineada)	Instrucción en código máq.
+0x0040000	           00000293
+0x0040004	           00000313
+0x0040008                  00228293
+0x004000c                  00530333
+0x0040010                  ff9ff06f
+
+
+Dirección	Byte
+0x0040000	93
+0x0040001	02
+0x0040002	00
+0x0040003	00
+0x0040004	13
+0x0040005	03
+0x0040006	00
+0x0040007	00
+0x0040008	93
+0x0040009	82
+0x004000a	22
+0x004000b	00
+0x004000c	33
+0x004000d	03
+0x004000e	53
+0x004000f	00
+0x0040010	6f
+0x0040011       f0
+0x0040012       9f 
+0x0040013       ff
+
+
+
+
+3-------------------------------------
+
+Dirección (alineada)	Instrucción en código máq.
+0x0040000	           00000293
+0x0040004	           00100313
+0x0040008                  006283b3
+0x004000c                  000302b3
+0x0040010                  00038333
+0x0040014	           ff5ff06f
+
+
+Dirección	Byte
+0x0040000	93
+0x0040001	02
+0x0040002	00
+0x0040003	00
+0x0040004	13
+0x0040005	03
+0x0040006	01
+0x0040007	00
+0x0040008	b3
+0x0040009	83
+0x004000a	62
+0x004000b	00
+0x004000c	b3
+0x004000d	02
+0x004000e	03
+0x004000f	00
+0x0040010	33
+0x0040011       83
+0x0040012       03 
+0x0040013       00
+0x0040014	6f
+0x0040015       f0
+0x0040016       5f 
+0x0040017       ff
+
+

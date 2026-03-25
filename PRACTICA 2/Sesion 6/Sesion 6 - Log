@@ -1,0 +1,34 @@
+Sesión 6 -  Cadenas de caracteres URL
+
+1 - Cadenas definidas en tiempo de compilación URL
+2 - Cadenas definidas en tiempo de ejecución URL
+3 - Manipulando cadenas. Instrucciones lb y sb URL
+4 - Accediendo a los displays y al teclado hexadecimal URL
+5 - Medias palabras. Alineamiento. Directiva Include URL
+
+
+las cadenas se almacenan en .data
+
+Cadenas en tiempo de Compilacion
+ - Definir e imprimir cadenas
+.string"-"
+
+Cadenas en tiempo de Ejecución
+ - Introducir, leer e imprimir una cadena
+.space NUMER0 ---> readstring
+
+
+PRINT STRING
+READ STRING
+
+Manipular cadenas con lb, sb
+
+
+DISPLAY DE 7 SEGMENTOS DERECHO ______ entrada: 0xFFFF0010
+DISPLAY DE 7 SEGMENTOS IZQUIERDO ______ entrada: 0xFFFF0011
+TECLADO HEXADECIMAL ______ entrada: 0xFFFF0012 ______ salida: 0xFFFF0014
+
+
+.include ---> llama a otros ficheros
+.align ---> aliena las posiciones de memoria
+
